@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "84640485998",
+    "project_id": "registroasistencia-bf468",
+    "storage_bucket": "registroasistencia-bf468.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:84640485998:android:ab6f8117ae9adf6d86cc7f",
+        "android_client_info": {
+          "package_name": "com.example.movillogin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCuPoo8yVounQ9KTNn-a6Djd8J2jyE8se8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
